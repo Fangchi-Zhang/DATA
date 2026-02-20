@@ -54,8 +54,7 @@ This file integrates both quantitative and qualitative materials supporting the 
 
 ## 4. Citation
 
-If you use the data from this repository in your work, please cite the original study:
-- Zhang, F., et al. (2025). **Title of the Study**. *Journal Name*, *Volume*(Issue), Pages. 
+If you use the data from this repository in your work, please cite the original study “Folk Ritual as Cultural Capital: Multidimensional Social Therapeutic Effects of Local Practices”. 
 
 ## 5. License
 
