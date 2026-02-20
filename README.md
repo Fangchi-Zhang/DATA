@@ -60,5 +60,3 @@ If you use the data from this repository in your work, please cite the original 
 ## 5. License
 
 This dataset is provided for academic research purposes only. The data cannot be used for commercial purposes without explicit permission from the author(s).
-
-For any questions or inquiries, please contact [your contact information].
